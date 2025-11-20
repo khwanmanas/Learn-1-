@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="EN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Resume - KHWANMANAS KLAIMEE</title>
+
+<!-- Bootstrap CSS -->
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+<style>
+  /* Reset + Font */
+  * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Monaco", "Courier New", monospace;
+}
+
+/* ซ่อน @ จากบอท แต่ให้มนุษย์เห็น */
+.hide::before {
+    content: "@";
+}
+
+.hide {
+    display: none;
+}
+
+
+  /* Navbar */
+  .navbar{ background-color:#c9b6f2; }
+  .navbar .nav-link{ color:#fff; font-weight:500; }
+  .navbar .nav-link:hover{ color:#f8f0ff; }
+
+  /* Resume Container */
+  .resume{ max-width:1000px; margin:40px auto; background:#fff; display:flex; flex-wrap:wrap; box-shadow:0 0 20px rgba(0,0,0,0.15); border-radius:10px; overflow:hidden; }
+
+  /* LEFT SIDE */
+  .left{ flex:1 1 35%; background:#c9b6f2; padding:30px 20px; color:#fff; }
+  .profile-pic{ width:160px; height:160px; border-radius:50%; border:6px solid #ededff; margin:auto; margin-bottom:20px; overflow:hidden; }
+  .profile-pic img{ width:100%; height:100%; object-fit:cover; }
+
+  .section-title{ font-size:18px; font-weight:700; margin:25px 0 10px; color:#fff; }
+  .info-box{ background:#a288e3; padding:12px 15px; margin-bottom:17px; border-radius:6px; }
+  .info-box p{ font-size:14px; padding:4px 0; }
+  .skill-bar{ width:100%; height:8px; background:#8d75d7; border-radius:10px; margin-bottom:10px; }
+  .skill-bar span{ display:block; height:100%; background:#fff; border-radius:10px; }
+
+  .hobbies{ display:flex; gap:20px; font-size:26px; margin-top:10px; color:#fff; }
+
+  /* RIGHT SIDE */
+  .right{ flex:1 1 65%; padding:40px; }
+  h1.name{ font-size:35px; font-weight:700; color:#6b4fa1; margin-bottom:5px; }
+  em.major{ font-size:18px; display:block; margin-bottom:5px; color:#7f6aa8; }
+  .sub-title{ font-size:20px; font-weight:bold; margin:25px 0 10px; border-bottom:3px solid #c9b6f2; display:inline-block; color:#6b4fa1; }
+  .text-box{ font-size:14px; line-height:1.7; color:#444; }
+  .edu-item, .work-item{ margin-bottom:15px; }
+  .year{ font-weight:bold; color:#6b4fa1; }
+
+  /* Responsive */
+  @media(max-width:768px){ .resume{ flex-direction:column; } .left,.right{ flex:1 1 100%; } }
+</style>
+</head>
+<body>
+
+<!-- Navbar -->
+<nav class="navbar navbar-expand-lg navbar-light sticky-top">
+  <div class="container">
+    <a class="navbar-brand text-white fw-bold" href="#">Resume</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarNav">
+      <ul class="navbar-nav ms-auto">
+        <li class="nav-item"><a class="nav-link" href="#about">About Me</a></li>
+        <li class="nav-item"><a class="nav-link" href="#education">Education</a></li>
+        <li class="nav-item"><a class="nav-link" href="#work">Work Experience</a></li>
+        <li class="nav-item"><a class="nav-link" href="#skills">Skills</a></li>
+        <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<div class="resume">
+
+  <!-- LEFT SIDE -->
+  <div class="left">
+    <div class="profile-pic"><img src="me.jpg" alt="profile"></div>
+
+    <div class="section-title">CONTACT</div>
+    <div class="info-box">
+      <ol>
+        <li>📧 khwanmanas.klaimee1@gmail</li>
+        <li>📞 061-xxx-4911</li>
+        <li>🏠 Bangkok, Thailand</li>
+      </ol>
+    </div>
+
+    <div class="section-title">LANGUAGES</div>
+    <div class="info-box">
+      <p>HTML</p><div class="skill-bar"><span style="width:40%;"></span></div>
+      <p>CSS</p><div class="skill-bar"><span style="width:30%;"></span></div>
+      <p>Java</p><div class="skill-bar"><span style="width:50%;"></span></div>
+      <p>SQL</p><div class="skill-bar"><span style="width:70%;"></span></div>
+    </div>
+
+    <div class="section-title">SKILLS</div>
+    <div class="info-box">
+      <p>Website Design</p><div class="skill-bar"><span style="width:40%;"></span></div>
+      <p>Programming</p><div class="skill-bar"><span style="width:35%;"></span></div>
+    </div>
+
+    <div class="section-title">HOBBIES</div>
+    <div class="hobbies">🎵 🎮 📖</div>
+  </div>
+
+  <!-- RIGHT SIDE -->
+  <div class="right">
+    <h1 class="name">KHWANMANAS KLAIMEE</h1>
+    <em class="major">Computer Engineering and Artificial Intelligence(CAI)</em>
+    <p>Faculty of Engineering and Technology</p>
+    <p><a href="http://pim.ac.th" target="_blank">Panyapiwat Institute of Management</a></p>
+
+    <div id="about" class="sub-title">ABOUT ME</div>
+    <p class="text-box">Seeking an internship opportunity in the field of Software Engineer. Highly motivated to develop software engineering skills through hands-on experience in a real-world environment. Possessing a basic understanding of programming and analytical thinking, and eager to expand my knowledge in software development while contributing to the team with enthusiasm and dedication.
+
+    </p>
+
+    <div id="education" class="sub-title">EDUCATION</div>
+    <div class="edu-item">
+      <span class="year">2024-PRESENT</span>
+      <p>PANYAPIWAT INSTITUTE OF MANAGEMENT</p>
+      <p>Faculty of Engineering and Technology</p>
+      <p>Major: Computer Engineering and AI</p>
+    </div>
+
+    <div id="work" class="sub-title">WORK EXPERIENCE</div>
+    <div class="work-item">
+      <span class="year">MARCH 2025-MAY 2025</span> 
+            <p>CP ALL PUBLIC COMPANY LIMITED.</p>
+            <p>Trainee / 7-Eleven</p>
+            <p>💜 Organize store merchandise according to company standards.</p>
+            <p>💜 Provide customer service according to company standards.</p>
+            <p>💜 Assist and support team members.</p>
+    </div>
+     <div class="work-item">
+            <span class="year">2021-2024</span> 
+            <p>CP ALL PUBLIC COMPANY LIMITED.</p>
+            <p>Full-time / 7-Eleven</p>
+            <p>💜 Manage and arrange assigned products to align with company standards.</p>
+            <p>💜 Provide customer service according to company standards.</p>
+            <P>💜 Assist and support team members.</p>
+        </div>
+
+    <div id="skills" class="sub-title">SKILLS</div>
+    <ul>
+      <li>HTML, CSS, JavaScript</li>
+      <li>Bootstrap</li>
+      <li>Git/GitHub</li>
+      <li>Problem Solving & Analytical Thinking</li>
+    </ul>
+
+    <div id="contact" class="sub-title">CONTACT</div>
+    <ol>
+      <li>📧 khwanmanas.klaimee1@gmail.com</li>
+      <li>📞 061-xxx-4911</li>
+      <li>🏠 Bangkok, Thailand</li>
+    </ol>
+  </div>
+
+</div>
+
+<!-- Bootstrap JS -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>
+
+<!-- Bootstrap JS -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>
