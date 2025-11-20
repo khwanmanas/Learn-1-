@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="UTF-8">
+<title>Resume Template - Pastel Purple</title>
+<style>
+    *{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Monaco", "Courier New", monospace;
+}
+
+
+    body{
+        background:#e9e3f9;         /* พาสเทลม่วงอ่อน */
+        display:flex;
+        justify-content:center;
+        padding:30px;
+    }
+
+    .resume{
+        width:850px;
+        background:#fff;
+        display:flex;
+        box-shadow:0 0 20px rgba(0,0,0,0.15);
+        border-radius:10px;
+        overflow:hidden;
+    }
+
+    /* LEFT SIDE */
+    .left{
+        width:35%;
+        background:#c9b6f2; /* pastel purple */
+        padding:30px 20px;
+        color:#fff;
+    }
+
+    .profile-pic{
+        width:160px;
+        height:160px;
+        border-radius:50%;
+        border:8px solid #ededff;
+        margin:auto;
+        overflow:hidden;
+        margin-bottom:20px;
+    }
+
+    .profile-pic img{
+        width:100%;
+        height:100%;
+        object-fit:cover;
+    }
+
+    .section-title{
+        font-size:18px;
+        font-weight:700;
+        margin:25px 0 10px;
+        color:#fff;
+    }
+
+    .info-box{
+        background:#a288e3; /* pastel purple darker */
+        padding:12px 15px;
+        margin-bottom:17px;
+        border-radius:6px;
+    }
+
+    .info-box p{
+        font-size:14px;
+        padding:4px 0;
+    }
+
+    .skill-bar{
+        width:100%;
+        height:6px;
+        background:#8d75d7;
+        margin-top:5px;
+        border-radius:10px;
+    }
+
+    .skill-bar span{
+        display:block;
+        height:100%;
+        background:#ffffff;
+        border-radius:10px;
+    }
+
+    .hobbies{
+        display:flex;
+        gap:20px;
+        font-size:26px;
+        margin-top:10px;
+        color:#fff;
+    }
+
+    /* RIGHT SIDE */
+    .right{
+        width:65%;
+        padding:40px;
+    }
+
+    .name{
+        font-size:35px;
+        font-weight:700;
+        color:#6b4fa1;
+        margin-bottom:5px;
+    }
+
+    .job-title{
+        font-size:18px;
+        color:#7f6aa8;
+        margin-bottom:20px;
+    }
+
+    .sub-title{
+        font-size:20px;
+        font-weight:bold;
+        margin:25px 0 10px;
+        border-bottom:3px solid #c9b6f2; /* pastel line */
+        display:inline-block;
+        color:#6b4fa1;
+    }
+
+    .text-box{
+        font-size:14px;
+        line-height:1.7;
+        color:#444;
+    }
+
+    .edu-item, .work-item{
+        margin-bottom:15px;
+    }
+
+    .year{
+        font-weight:bold;
+        color:#6b4fa1; /* purple text */
+    }
+</style>
+</head>
+
+<body>
+<div class="resume">
+
+    <!-- LEFT -->
+    <div class="left">
+        <div class="profile-pic">
+            <img src="me.jpg" alt="profile">
+        </div>
+
+        <div class="section-title">CONTACT</div>
+        <div class="info-box">
+            <p>📞 061-367-4911</p>
+            <p>📧 khwanmanas.klaimee1@gmail.com</p>
+        </div>
+
+        <div class="section-title">LANGUAGES</div>
+        <div class="info-box">
+            <p>HTML</p>
+            <div class="skill-bar"><span style="width: 40%;"></span></div>
+            <p>CSS</p>
+            <div class="skill-bar"><span style="width: 30%;"></span></div>
+            <p>Java</p>
+            <div class="skill-bar"><span style="width: 50%;"></span></div>
+            <p>SQL</p>
+            <div class="skill-bar"><span style="width: 70%;"></span></div>
+        </div>
+
+        <div class="section-title">SKILLS</div>
+        <div class="info-box">
+            <p>Website Design</p>
+            <div class="skill-bar"><span style="width: 40%;"></span></div>
+            <p>Programming</p>
+            <div class="skill-bar"><span style="width: 35%;"></span></div>
+        </div>
+
+        <div class="section-title">HOBBIES</div>
+        <div class="hobbies">
+            🎵 🎮 📖
+        </div>
+    </div>
+
+    <!-- RIGHT -->
+    <div class="right">
+        <div class="name">KHWANMANAS KLAIMEE</div>
+        <div class="job-title">Software Engineer</div>
+
+        <div class="sub-title">ABOUT ME</div>
+        <p class="text-box">
+            Seeking an internship opportunity in the field of Software Engineer. Highly motivated to develop software engineering skills through hands-on experience in a real-world environment. Possessing a basic understanding of programming and analytical thinking, and eager to expand my knowledge in software development while contributing to the team with enthusiasm and dedication.
+        </p>
+
+        <div class="sub-title">EDUCATION</div>
+        <div class="edu-item">
+            <span class="year">JUNE 2024 - PRESENT</span>
+            <p>PANYAPIWAT INSTITUTE OF MANAGEMENT</p> 
+            <p>Faculty of Engineering and Technology</p>
+            <P>Major: Computer Engineering and Artificial Intelligence(CAI)</p>
+            <p>GPAX : 2.73</p>
+
+        </div>
+
+        <div class="sub-title">WORK EXPERIENCE</div>
+        <div class="work-item">
+            <span class="year">MARCH 2025-MAY 2025</span> 
+            <p>CP ALL PUBLIC COMPANY LIMITED.</p>
+            <p>Trainee / 7-Eleven</p>
+            <p>💜 Organize store merchandise according to company standards.</p>
+            <p>💜 Provide customer service according to company standards.</p>
+            <p>💜 Assist and support team members.</p>
+        </div>
+        <div class="work-item">
+            <span class="year">2021-2024</span> 
+            <p>CP ALL PUBLIC COMPANY LIMITED.</p>
+            <p>Full-time / 7-Eleven</p>
+            <p>💜 Manage and arrange assigned products to align with company standards.</p>
+            <p>💜 Provide customer service according to company standards.</p>
+            <P>💜 Assist and support team members.</p>
+            <p></p>
+        </div>
+    </div>
+
+</div>
+</body>
+</html>
